@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Generate a personalized weekly strength training plan in seconds. Pick your goal, experience level, equipment, and schedule — get a structured plan with sets, reps, rest, and progression guidance." />
+    <meta name="theme-color" content="#f6f4ef" />
+    <title>Training Plan Quick Builder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <h1>Training Plan Quick Builder</h1>
+        <p class="tagline">Answer five questions, get a ready-to-use weekly training plan.</p>
+      </header>
+
+      <main>
+        <form id="plan-form" class="card form-card" novalidate>
+          <div class="field-grid">
+            <div class="field">
+              <label for="goal">Goal</label>
+              <select id="goal" name="goal" required>
+                <option value="strength">Strength</option>
+                <option value="muscle-gain">Muscle gain</option>
+                <option value="fat-loss">Fat loss</option>
+                <option value="general-fitness">General fitness</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="experience">Experience</label>
+              <select id="experience" name="experience" required>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="days">Days per week</label>
+              <select id="days" name="days" required>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="equipment">Equipment</label>
+              <select id="equipment" name="equipment" required>
+                <option value="full-gym">Full gym</option>
+                <option value="dumbbells">Dumbbells</option>
+                <option value="bodyweight">Bodyweight</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="duration">Session duration</label>
+              <select id="duration" name="duration" required>
+                <option value="30">30 minutes</option>
+                <option value="45">45 minutes</option>
+                <option value="60">60 minutes</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Generate plan</button>
+        </form>
+
+        <section id="plan-output" class="plan-output" aria-live="polite"></section>
+      </main>
+
+      <footer class="disclaimer">
+        <p>
+          <strong>Disclaimer:</strong> This tool provides general fitness guidance only and is not medical advice.
+          Consult a qualified health professional before starting any new training program.
+        </p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
